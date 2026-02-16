@@ -1,0 +1,35 @@
+
+
+body{
+  background-image: url('gunungindah.jpg');
+  background-size: cover;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.bg {
+  background:transparent;
+  backdrop-filter: blur(20px);
+  border:2px solid black;
+  width:40vh;
+  height:45vh;
+  border-radius: 5vh;
+}
+
+.h1 {
+  font-size:4vh;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+.h2 {
+  display: grid;
+  justify-content:start;
+  align-items: start;
+  margin:3vh;
+  font-size:4vh;
+}
+.li {
+    font-size:3vh;
+}
